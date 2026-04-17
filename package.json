@@ -26,7 +26,7 @@
     "@aws-lambda-powertools/metrics": "^2.32.0",
     "@aws-lambda-powertools/parser": "^2.32.0",
     "@aws-lambda-powertools/tracer": "^2.32.0",
-    "@middy/core": "7.2.1",
+    "@middy/core": "7.2.3",
     "aws-cdk-lib": "^2.248.0",
     "constructs": "^10.6.0",
     "source-map-support": "^0.5.21",
