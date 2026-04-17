@@ -12,7 +12,7 @@
     "update:deps": "npx npm-check-updates -u"
   },
   "devDependencies": {
-    "@biomejs/biome": "^2.4.11",
+    "@biomejs/biome": "^2.4.12",
     "@types/aws-lambda": "^8.10.161",
     "@types/node": "^25.6.0",
     "aws-cdk": "^2.1118.0",
